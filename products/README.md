@@ -42,10 +42,20 @@ Persist accepted data while preserving its established content.
 Retrieve engineering evidence through deterministic and repeatable audit
 queries.
 
-**Available:** qualified delivery material and a qualified runtime realization
-within the declared scope.
+**Available:** Assured Integration-Ready Engineering Service Specification
+1.0.1. Qualified Runtime and Qualified Delivery established.
 
 [Explore DATA1-ES](data/engineering-services/DATA1/)
+
+### DATA2-ES — Assured Persistent Document Storage
+
+Preserve persistent documents with explicit operation outcomes,
+controlled state transitions and verifiable content integrity.
+
+**Available:** Assured Integration-Ready Engineering Service Specification
+1.0.0. Qualified Runtime and Qualified Delivery established.
+
+[Explore DATA2-ES](data/engineering-services/DATA2/)
 
 [Browse Data Services](data/)
 

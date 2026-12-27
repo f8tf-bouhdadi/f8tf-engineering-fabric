@@ -60,6 +60,35 @@ The previous Standard Qualified Delivery 1.0 remains available.
 
 [Explore DATA1-ES](engineering-services/DATA1/)
 
+---
+
+### DATA2-ES — Assured Persistent Document Storage Engineering Service
+
+**Need**
+
+Preserve persistent documents while maintaining control
+of document identity, content integrity and state transitions.
+
+**Interaction promise**
+
+Establish, retrieve, replace and remove documents through
+explicit contractual interactions and controlled mutation.
+
+**Useful for**
+
+Document management, controlled state evolution,
+content integrity and auditable data compositions.
+
+**Availability**
+
+- Qualified Delivery 1.0.0 established.
+- Qualified Runtime 1.0.0 established.
+- Assured Integration-Ready Engineering Service Specification 1.0.0.
+
+Binary distribution remains subject to redistribution review.
+
+[Explore DATA2-ES](engineering-services/DATA2/)
+
 ## Data Service Portfolio
 
 The following service identities define the current direction of the broader
@@ -67,10 +96,6 @@ F8TF Data Services portfolio.
 
 They are introduced here as portfolio capabilities. Their individual public
 service surfaces and lifecycle products are established progressively.
-
-### DATA2-ES — Persistent Document Storage
-
-Manage engineering documents through a contractual persistent storage service.
 
 ### DATA3-ES — Versioned Key-Value Index
 
@@ -139,5 +164,6 @@ than to this family navigation page.
 
 - [DATA0-ES — Foundational Immutable Data Persistence](engineering-services/DATA0/)
 - [DATA1-ES — Deterministic Audit Query](engineering-services/DATA1/)
+- [DATA2-ES — Assured Persistent Document Storage Engineering Service](engineering-services/DATA2/)
 - [F8TF Interaction Services Catalog](../)
 - [F8TF Communication Services](../com/)
