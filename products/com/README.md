@@ -57,7 +57,7 @@ interaction identity preservation.
 
 **Availability**
 
-Public Assured Design, Qualified Runtime and Verifiable Delivery lifecycle
+Public Assured Integration-Ready Engineering Service Specification, Qualified Runtime and Qualified Delivery lifecycle
 products are available.
 
 [Explore COM2-ES](engineering-services/COM2-ES/)
@@ -110,7 +110,7 @@ An established F8TF Interaction Service may expose technical material including:
 - RM-ODP engineering specifications;
 - qualification and verification material;
 - reproducible evidence;
-- Assured Design, Qualified Runtime or Verifiable Delivery products where
+- Assured Integration-Ready Engineering Service Specification, Qualified Runtime or Qualified Delivery products where
   available.
 
 Technical depth remains attached to the individual Interaction Service rather

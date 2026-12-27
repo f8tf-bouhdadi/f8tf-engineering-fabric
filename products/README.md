@@ -12,7 +12,7 @@ guarantees and exposes lifecycle products according to its current maturity.
 Carry complete application messages over a byte-stream transport with explicit
 framing guarantees.
 
-**Available:** Assured Design and qualified runtime material.
+**Available:** Assured Integration-Ready Engineering Service Specification and qualified runtime material.
 
 [Explore COM1-ES](com/engineering-services/COM1-ES/)
 
@@ -21,7 +21,7 @@ framing guarantees.
 Establish a controlled admission boundary for structured interactions with
 explicit outcomes and identity preservation.
 
-**Available:** Assured Design, Qualified Runtime and Verifiable Delivery.
+**Available:** Assured Integration-Ready Engineering Service Specification, Qualified Runtime and Qualified Delivery.
 
 [Explore COM2-ES](com/engineering-services/COM2-ES/)
 

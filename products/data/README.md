@@ -50,8 +50,13 @@ Verification, compliance, traceability and engineering audit.
 
 **Availability**
 
-Standard Qualified Delivery is public. A qualified runtime realization exists
-within the declared qualified scope.
+Assured Integration-Ready Engineering Service Specification 1.0.1
+is publicly available.
+
+Qualified Runtime and Qualified Delivery have been established.
+Evaluation and operational access can be discussed with F8TF.
+
+The previous Standard Qualified Delivery 1.0 remains available.
 
 [Explore DATA1-ES](engineering-services/DATA1/)
 

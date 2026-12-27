@@ -23,7 +23,7 @@ state management and distributed data concerns.
 
 ## What can you obtain?
 
-### Assured Design
+### Assured Integration-Ready Engineering Service Specification
 
 An assured specification of the interaction, its Service Contract and its
 declared guarantees, ready for realization and integration.
@@ -33,7 +33,7 @@ declared guarantees, ready for realization and integration.
 A qualified executable realization whose identity and qualified behavior are
 explicitly established.
 
-### Verifiable Delivery
+### Qualified Delivery
 
 A delivery that the client can independently verify and operate within its
 declared scope.
