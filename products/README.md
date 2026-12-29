@@ -46,7 +46,7 @@ each completed Interrogation with its originating invocation.
 
 Persist accepted data while preserving its established content.
 
-**Available:** qualified runtime and verifiable delivery material.
+**Available:** Qualified Runtime Delivery 1.0.2, qualified runtime evidence and historical Client Audit Kit 1.0.
 
 [Explore DATA0-ES](data/engineering-services/DATA0/)
 

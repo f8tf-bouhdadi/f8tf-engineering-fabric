@@ -26,7 +26,7 @@ Persistence, verification, replay, traceability and audit.
 
 **Availability**
 
-Public Qualified Runtime Delivery and Standard Qualified Delivery.
+Public Qualified Runtime Delivery 1.0.2, qualified runtime evidence and historical Standard Qualified Delivery 1.0.
 
 [Explore DATA0-ES](engineering-services/DATA0/)
 
