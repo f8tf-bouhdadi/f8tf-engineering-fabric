@@ -4,82 +4,16 @@ COM1-ES is a reusable communication engineering brick with explicit Service
 Guarantees and three successive assurance products designed to reduce risk
 across specification, realization and delivery:
 
-- **Product 1 — Assured Integration-Ready Engineering Service Specification**
-  reduces **Specification & Integration Risk**;
-- **Product 2 — Qualified Runtime**
-  reduces **Realization & Qualification Risk**;
 - **Product 3 — Qualified Delivery**
   reduces **Delivery & Acquisition Risk**.
+- **Product 2 — Qualified Runtime**
+  reduces **Realization & Qualification Risk**;
+- **Product 1 — Assured Integration-Ready Engineering Service Specification**
+  reduces **Specification & Integration Risk**;
 
 The complete public engineering surface remains inspectable from the Service
 Contract and Service Guarantees through specification, integration,
 qualification and independent client verification.
-
-## Engineering Service Products
-
-COM1-ES is provided through three successive lifecycle products governed by
-the same authoritative Service Guarantees.
-
-### Product 1 — Assured Integration-Ready Engineering Service Specification
-
-**Public downloadable product**
-
-Product 1 defines and assures the COM1-ES specification and provides the
-integration-ready realization prescription.
-
-The assured specification is published as:
-
-- [COM1 Assured Integration-Ready Specification 1.0.0](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/tag/com1-assured-integration-ready-specification-v1.0.0)
-
-Product 1 documentation:
-
-- [Product 1 — Assured Integration-Ready Engineering Service Specification](products/product1-assured-integration-ready-specification/README.md)
-
-### Product 2 — Qualified Runtime
-
-**Public qualification documentation**
-
-Product 2 extends Product 1 through executable realization, executable
-qualification and Qualified Runtime Identity.
-
-Public Product 2 documentation exposes qualification and runtime-identity
-information without publishing the private development source tree.
-
-The qualified executable delivery is published as:
-
-- [COM1 Qualified Runtime Delivery 1.0.0](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/tag/com1-qualified-runtime-delivery-v1.0.0)
-
-Product 2 documentation:
-
-- [Product 2 — Qualified Runtime](products/product2-qualified-runtime/README.md)
-
-### Product 3 — Qualified Delivery
-
-**Public qualified-delivery documentation**
-
-Product 3 extends Product 2 through the delivery boundary and establishes an
-independently verifiable and operable Qualified Delivery.
-
-Product 3 documentation:
-
-- [Product 3 — Qualified Delivery](products/product3-qualified-delivery/README.md)
-
-Its public presentation remains separate from Product 2 and does not alter
-the Product 1 or Product 2 engineering boundaries.
-
-The authoritative COM1-ES Service Guarantees are not redefined between these
-three products.
-
-## Product 1 — Public Specification Surface
-
-This public surface exposes:
-
-**COM1-ES Product 1 — Assured Integration-Ready Engineering Service Specification**
-
-Product 1 defines what COM1-ES commits to provide, how its authoritative Service
-Guarantees are preserved across the RM-ODP specification chain, and how an
-independent integrator may derive a conforming realization without redefining
-the Service Contract or Service Guarantees.
 
 ## When COM1-ES Is Relevant
 
@@ -101,6 +35,79 @@ COM1-ES is not merely a framing implementation.
 It is an Engineering Service whose Product 1 specification makes the required
 interaction guarantees explicit, preserves them across the RM-ODP viewpoints
 and exposes an integration-ready realization prescription.
+
+## Engineering Service Products
+
+COM1-ES is provided through three successive lifecycle products governed by
+the same authoritative Service Guarantees.
+
+### Product 3 — Qualified Delivery
+
+**Download and evaluate COM1.**
+
+- [Download Qualified Delivery](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/download/com1-qualified-runtime-delivery-v1.0.0/F8TF_COM1_QUALIFIED_RUNTIME_DELIVERY_1.0.0.tar.gz)
+- [Download SHA-256 checksum](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/download/com1-qualified-runtime-delivery-v1.0.0/F8TF_COM1_QUALIFIED_RUNTIME_DELIVERY_1.0.0.tar.gz.sha256)
+
+Requirements: .NET 8 Runtime, Bash, Python 3, tar and sha256sum.
+
+The published archive retains its historical Qualified Runtime Delivery name.
+
+Product 3 extends Product 2 through the delivery boundary and establishes an
+independently verifiable and operable Qualified Delivery.
+
+Product 3 documentation:
+
+- [Product 3 — Qualified Delivery](products/product3-qualified-delivery/README.md)
+
+Its public presentation remains separate from Product 2 and does not alter
+the Product 1 or Product 2 engineering boundaries.
+
+The authoritative COM1-ES Service Guarantees are not redefined between these
+three products.
+
+### Product 2 — Qualified Runtime
+
+**Public qualification documentation**
+
+Product 2 extends Product 1 through executable realization, executable
+qualification and Qualified Runtime Identity.
+
+Public Product 2 documentation exposes qualification and runtime-identity
+information without publishing the private development source tree.
+
+The qualified runtime is included in Product 3:
+
+- [COM1 Qualified Runtime Delivery 1.0.0](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/tag/com1-qualified-runtime-delivery-v1.0.0)
+
+Product 2 documentation:
+
+- [Product 2 — Qualified Runtime](products/product2-qualified-runtime/README.md)
+
+### Product 1 — Assured Integration-Ready Engineering Service Specification
+
+**Public downloadable product**
+
+Product 1 defines and assures the COM1-ES specification and provides the
+integration-ready realization prescription.
+
+The assured specification is published as:
+
+- [COM1 Assured Integration-Ready Specification 1.0.0](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/tag/com1-assured-integration-ready-specification-v1.0.0)
+
+Product 1 documentation:
+
+- [Product 1 — Assured Integration-Ready Engineering Service Specification](products/product1-assured-integration-ready-specification/README.md)
+
+## Product 1 — Public Specification Surface
+
+This public surface exposes:
+
+**COM1-ES Product 1 — Assured Integration-Ready Engineering Service Specification**
+
+Product 1 defines what COM1-ES commits to provide, how its authoritative Service
+Guarantees are preserved across the RM-ODP specification chain, and how an
+independent integrator may derive a conforming realization without redefining
+the Service Contract or Service Guarantees.
 
 ## Enterprise Objective
 

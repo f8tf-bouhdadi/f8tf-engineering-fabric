@@ -119,16 +119,62 @@ not part of this public product surface.
 The distributable Qualified Delivery may therefore be provided independently
 of the private engineering repository and its internal production mechanisms.
 
-### Request Product 3 Access
+### Download and Evaluate
 
-Organizations interested in evaluating or obtaining the COM1-ES Qualified
-Delivery may open a request through the public repository:
+**Version: 1.0.0**
 
-- [Request COM1-ES Product 3 Access](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/issues/new)
+- [Download Qualified Delivery](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/download/com1-qualified-runtime-delivery-v1.0.0/F8TF_COM1_QUALIFIED_RUNTIME_DELIVERY_1.0.0.tar.gz)
+- [Download SHA-256 checksum](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/download/com1-qualified-runtime-delivery-v1.0.0/F8TF_COM1_QUALIFIED_RUNTIME_DELIVERY_1.0.0.tar.gz.sha256)
 
-The request may identify the intended operating or integration context. The
-Qualified Delivery is provided separately from the public engineering
-documentation.
+The historical release name is retained.
+The archive matches the published Sealed Delivery Identity.
+
+Requirements: .NET 8 Runtime, Bash, Python 3, tar and sha256sum.
+
+### Independent Client Evaluation
+
+Download both files into a fresh evaluation directory.
+
+Verify and extract the archive:
+
+    sha256sum -c F8TF_COM1_QUALIFIED_RUNTIME_DELIVERY_1.0.0.tar.gz.sha256
+    tar -xzf F8TF_COM1_QUALIFIED_RUNTIME_DELIVERY_1.0.0.tar.gz
+    cd F8TF_COM1_QUALIFIED_RUNTIME_DELIVERY_1.0.0
+    sha256sum -c MANIFEST.sha256
+    bash VERIFY_QUALIFIED_RUNTIME.sh
+
+Install COM1 into a new isolated directory:
+
+    target="$(mktemp -d)/com1"
+    bash INSTALL_COM1.sh "$target"
+    cd "$target"
+
+Ensure the local endpoint is available, then:
+
+    export COM1_HOST=127.0.0.1
+    export COM1_PORT=5002
+    bash START_COM1.sh
+    bash VERIFY_RUNTIME.sh
+    bash INTERACT_COM1.sh "F8TF public evaluation"
+    bash STATUS_COM1.sh
+    bash LOGS_COM1.sh
+    bash STOP_COM1.sh
+    bash UNINSTALL_COM1.sh
+
+The expected runtime verification result is:
+
+    COM1 Runtime Verification: PASS
+
+This procedure demonstrates operation within the delivered scope.
+It does not constitute new executable qualification or
+production-environment acceptance.
+
+### Discuss Your Integration
+
+- [Start an Engineering Service evaluation](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/issues/new)
+
+Organizations may discuss their integration context,
+engineering requirements and commercial support needs.
 
 ## Lifecycle Position
 

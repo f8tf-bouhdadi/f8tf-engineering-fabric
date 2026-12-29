@@ -12,7 +12,7 @@ guarantees and exposes lifecycle products according to its current maturity.
 Carry complete application messages over a byte-stream transport with explicit
 framing guarantees.
 
-**Available:** Assured Integration-Ready Engineering Service Specification and qualified runtime material.
+**Available:** Qualified Delivery, Qualified Runtime and Assured Integration-Ready Engineering Service Specification.
 
 [Explore COM1-ES](com/engineering-services/COM1-ES/)
 

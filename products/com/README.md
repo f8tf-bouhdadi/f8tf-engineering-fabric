@@ -30,8 +30,7 @@ request/response interactions.
 
 **Availability**
 
-Public service specification available. Qualified runtime realization exists
-within the declared qualified scope.
+Public Qualified Delivery, Qualified Runtime and Assured Integration-Ready Specification are available.
 
 [Explore COM1-ES](engineering-services/COM1-ES/)
 
@@ -86,8 +85,7 @@ Interrogation semantics.
 
 **Availability**
 
-Public Assured Integration-Ready Engineering Service Specification, Qualified
-Runtime and Qualified Delivery lifecycle products are available.
+Public Qualified Delivery, Qualified Runtime and Assured Integration-Ready Engineering Service Specification lifecycle products are available.
 
 [Explore COM3-ES](engineering-services/COM3-ES/)
 
