@@ -23,20 +23,20 @@ state management and distributed data concerns.
 
 ## What can you obtain?
 
-### Assured Integration-Ready Engineering Service Specification
+### Qualified Delivery
 
-An assured specification of the interaction, its Service Contract and its
-declared guarantees, ready for realization and integration.
+A delivery that the client can independently verify and operate within its
+declared scope.
 
 ### Qualified Runtime
 
 A qualified executable realization whose identity and qualified behavior are
 explicitly established.
 
-### Qualified Delivery
+### Assured Integration-Ready Engineering Service Specification
 
-A delivery that the client can independently verify and operate within its
-declared scope.
+An assured specification of the interaction, its Service Contract and its
+declared guarantees, ready for realization and integration.
 
 Availability depends on the maturity of each Interaction Service.
 

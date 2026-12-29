@@ -25,6 +25,19 @@ explicit outcomes and identity preservation.
 
 [Explore COM2-ES](com/engineering-services/COM2-ES/)
 
+### COM3-ES — Assured Operation Interaction
+
+Preserve declared operation semantics and associate
+each completed Interrogation with its originating invocation.
+
+**Available:**
+
+- Qualified Delivery 1.0.0
+- Qualified Runtime 1.0.0
+- Assured Integration-Ready Specification 1.0.0
+
+[Explore COM3-ES](com/engineering-services/COM3-ES/)
+
 [Browse Communication Services](com/)
 
 ## Data Services

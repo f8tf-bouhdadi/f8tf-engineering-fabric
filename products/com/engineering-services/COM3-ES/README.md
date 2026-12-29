@@ -9,25 +9,65 @@ It supports both Operation forms:
 - Announcement;
 - Interrogation.
 
+## When COM3-ES Is Relevant
+
+COM3-ES is intended for systems that expose declared Operation interactions and
+must preserve their contractual interaction semantics independently of a
+particular protocol, serialization format, routing mechanism or transport.
+
+Typical concerns include:
+
+- preserving the identity of the declared Operation;
+- preserving Announcement versus Interrogation semantics;
+- establishing invocation conformance;
+- preventing technical acknowledgements from redefining Announcement semantics;
+- constraining Interrogation terminations to declared termination types;
+- preserving invocation-to-termination association;
+- establishing a single contractual termination for a completed Interrogation.
+
 ## Products
 
 COM3-ES follows the F8TF lifecycle-product model.
 
-### Product 1 — Assured Integration-Ready Engineering Service Specification
+### Product 3 — Qualified Delivery
 
-**Lifecycle:** `LCS-01` through `LCS-07`
+**Download and evaluate COM3.**
 
-Answers:
+- [Download Qualified Delivery](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/download/com3-qualified-delivery-v1.0.0/F8TF_COM3_SEALED_DELIVERY_5567828347bccc0f.tar.gz)
+- [Download SHA-256 checksum](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/download/com3-qualified-delivery-v1.0.0/F8TF_COM3_SEALED_DELIVERY_5567828347bccc0f.tar.gz.sha256)
 
-**What shall the engineering brick guarantee?**
+**Evaluation prerequisites**
 
-Product 1 establishes the Service Contract, authoritative Service Guarantees,
-RM-ODP specifications, applicable correspondences, specification assurance and
-integration-ready realization responsibilities.
+- .NET 8 and ASP.NET Core 8 runtimes.
+- Bash, curl and SHA-256 verification tools.
 
-- [Review Product 1 — Assured Specification](products/product1-assured-integration-ready-specification/)
+**Quick evaluation**
 
-- [COM3-ES Product 1 — Assured Integration-Ready Specification 1.0.0](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/tag/com3-assured-integration-ready-specification-v1.0.0)
+1. Download the archive and its SHA-256 checksum.
+2. Verify the archive checksum and extract it.
+3. Read `README_OPERATOR.md`.
+4. Execute `bash VERIFY_DELIVERY.sh`.
+5. Review the six delivery verification results.
+
+The procedure verifies delivery integrity and operational
+availability within the declared scope.
+
+It does not independently requalify all seven
+COM3 Service Guarantees.
+
+[Discuss your integration requirements with F8TF](../../../../evaluation/)
+
+**Lifecycle:** `LCS-11` through `LCS-16`
+
+Product 3 establishes the independently verifiable and operable Qualified
+Delivery surface for COM3-ES.
+
+- [Review Product 3 — Qualified Delivery](products/product3-qualified-delivery/)
+
+The public Product 3 engineering surface and sealed Qualified Delivery release
+are published.
+
+- [COM3-ES Product 3 — Qualified Delivery 1.0.0](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/tag/com3-qualified-delivery-v1.0.0)
 
 ### Product 2 — Qualified Runtime
 
@@ -45,35 +85,21 @@ Identity.
 
 - [COM3-ES Product 2 — Qualified Runtime 1.0.0](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/tag/com3-qualified-runtime-v1.0.0)
 
-### Product 3 — Qualified Delivery
+### Product 1 — Assured Integration-Ready Engineering Service Specification
 
-**Lifecycle:** `LCS-11` through `LCS-16`
+**Lifecycle:** `LCS-01` through `LCS-07`
 
-Product 3 establishes the independently verifiable and operable Qualified
-Delivery surface for COM3-ES.
+Answers:
 
-- [Review Product 3 — Qualified Delivery](products/product3-qualified-delivery/)
+**What shall the engineering brick guarantee?**
 
-The public Product 3 engineering surface and sealed Qualified Delivery release
-are published.
+Product 1 establishes the Service Contract, authoritative Service Guarantees,
+RM-ODP specifications, applicable correspondences, specification assurance and
+integration-ready realization responsibilities.
 
-- [COM3-ES Product 3 — Qualified Delivery 1.0.0](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/tag/com3-qualified-delivery-v1.0.0)
+- [Review Product 1 — Assured Specification](products/product1-assured-integration-ready-specification/)
 
-## When COM3-ES Is Relevant
-
-COM3-ES is intended for systems that expose declared Operation interactions and
-must preserve their contractual interaction semantics independently of a
-particular protocol, serialization format, routing mechanism or transport.
-
-Typical concerns include:
-
-- preserving the identity of the declared Operation;
-- preserving Announcement versus Interrogation semantics;
-- establishing invocation conformance;
-- preventing technical acknowledgements from redefining Announcement semantics;
-- constraining Interrogation terminations to declared termination types;
-- preserving invocation-to-termination association;
-- establishing a single contractual termination for a completed Interrogation.
+- [COM3-ES Product 1 — Assured Integration-Ready Specification 1.0.0](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/tag/com3-assured-integration-ready-specification-v1.0.0)
 
 ## Authoritative Service Guarantees
 
