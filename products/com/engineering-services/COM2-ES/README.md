@@ -6,23 +6,44 @@ of structured interaction submissions.
 Its Product 1 specification makes admission behaviour explicit before an
 integrator commits to a concrete executable realization.
 
+## When COM2-ES Is Relevant
+
+COM2-ES is intended for systems that receive structured interaction units and
+must decide explicitly whether each submission is admitted.
+
+The service is relevant when an integration boundary requires properties such
+as:
+
+- explicit admission or rejection;
+- prevention of inadmissible submissions entering normal processing;
+- preservation of interaction identity on acceptance;
+- optional information that does not become an accidental admission
+  requirement.
+
 ## Products
 
 COM2-ES is represented publicly through three distinct lifecycle products.
 
-### Product 1 — Assured Integration-Ready Engineering Service Specification
+### Product 3 — Qualified Delivery
 
-**Lifecycle:** `LCS-01` through `LCS-07`
+**Download and evaluate COM2.**
+
+- [Download Qualified Delivery](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/download/com2-qualified-delivery-v1.0.0/F8TF_COM2_SEALED_DELIVERY_1.0.0.tar.gz)
+- [Download SHA-256 checksum](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/download/com2-qualified-delivery-v1.0.0/F8TF_COM2_SEALED_DELIVERY_1.0.0.tar.gz.sha256)
+
+Follow the evaluation procedure on the Product 3 page.
+
+**Lifecycle:** `LCS-11` through `LCS-16`
 
 Answers:
 
-**What shall the engineering brick guarantee?**
+**Which exact delivery can the recipient independently verify and operate?**
 
-Product 1 establishes the Service Contract, authoritative Service Guarantees,
-RM-ODP specifications, applicable correspondences, specification assurance and
-integration-ready realization responsibilities.
+Product 3 establishes the Operator Contract, Runtime Delivery, Delivery
+Verification, Qualified Delivery Identity, Sealed Delivery and Independent
+Client Verification and Operation.
 
-- [Review Product 1 — Assured Specification](products/product1-assured-integration-ready-specification/)
+- [Review Product 3 — Qualified Delivery](products/product3-qualified-delivery/)
 
 ### Product 2 — Qualified Runtime
 
@@ -37,19 +58,19 @@ COM2-ES Service Guarantees and the exact Qualified Runtime Identity.
 
 - [Review Product 2 — Qualified Runtime](products/product2-qualified-runtime/)
 
-### Product 3 — Qualified Delivery
+### Product 1 — Assured Integration-Ready Engineering Service Specification
 
-**Lifecycle:** `LCS-11` through `LCS-16`
+**Lifecycle:** `LCS-01` through `LCS-07`
 
 Answers:
 
-**Which exact delivery can the recipient independently verify and operate?**
+**What shall the engineering brick guarantee?**
 
-Product 3 establishes the Operator Contract, Runtime Delivery, Delivery
-Verification, Qualified Delivery Identity, Sealed Delivery and Independent
-Client Verification and Operation.
+Product 1 establishes the Service Contract, authoritative Service Guarantees,
+RM-ODP specifications, applicable correspondences, specification assurance and
+integration-ready realization responsibilities.
 
-- [Review Product 3 — Qualified Delivery](products/product3-qualified-delivery/)
+- [Review Product 1 — Assured Specification](products/product1-assured-integration-ready-specification/)
 
 The three products represent increasing engineering responsibility:
 
@@ -69,20 +90,6 @@ Product 1 defines what COM2-ES commits to provide, preserves the authoritative
 Service Guarantees through the RM-ODP viewpoint specifications, establishes
 the applicable pairwise RM-ODP correspondences, and provides an
 integration-ready realization prescription.
-
-## When COM2-ES Is Relevant
-
-COM2-ES is intended for systems that receive structured interaction units and
-must decide explicitly whether each submission is admitted.
-
-The service is relevant when an integration boundary requires properties such
-as:
-
-- explicit admission or rejection;
-- prevention of inadmissible submissions entering normal processing;
-- preservation of interaction identity on acceptance;
-- optional information that does not become an accidental admission
-  requirement.
 
 ## Enterprise Objective
 

@@ -21,7 +21,7 @@ framing guarantees.
 Establish a controlled admission boundary for structured interactions with
 explicit outcomes and identity preservation.
 
-**Available:** Assured Integration-Ready Engineering Service Specification, Qualified Runtime and Qualified Delivery.
+**Available:** Qualified Delivery, Qualified Runtime and Assured Integration-Ready Engineering Service Specification.
 
 [Explore COM2-ES](com/engineering-services/COM2-ES/)
 

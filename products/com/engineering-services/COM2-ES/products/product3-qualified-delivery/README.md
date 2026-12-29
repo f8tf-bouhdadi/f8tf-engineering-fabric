@@ -113,6 +113,40 @@ The published archive is the exact sealed COM2 Qualified Delivery established
 by LCS-15 and subsequently exercised through LCS-16 Independent Client
 Verification and Operation.
 
+## Quick Client Evaluation
+
+Requirements:
+
+- .NET 8 and ASP.NET Core 8 runtimes.
+- Bash, curl and SHA-256 verification tools.
+
+After verifying the downloaded archive checksum,
+extract the delivery.
+
+From the extracted delivery directory, execute:
+
+    (
+    set -euo pipefail
+    sha256sum -c MANIFEST.sha256
+    export COM2_QUALIFIED_RUNTIME_IDENTITY="$(realpath qualification/qualified_runtime.sha256)"
+    export TMPDIR="$(mktemp -d)"
+    bash VERIFY_DELIVERY.sh
+    sha256sum -c MANIFEST.sha256
+    )
+
+The qualified runtime identity is already included
+in the sealed delivery.
+
+This procedure was exercised successfully
+in an isolated Windows client environment.
+
+All seven delivery verification obligations passed.
+The sealed delivery files remained unchanged.
+
+This establishes delivery verification and operational
+availability, not a new executable qualification
+of all COM2 Service Guarantees.
+
 ## Product 3 Boundary
 
 Product 3 establishes:

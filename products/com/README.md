@@ -57,7 +57,7 @@ interaction identity preservation.
 
 **Availability**
 
-Public Assured Integration-Ready Engineering Service Specification, Qualified Runtime and Qualified Delivery lifecycle
+Public Qualified Delivery, Qualified Runtime and Assured Integration-Ready Engineering Service Specification lifecycle
 products are available.
 
 [Explore COM2-ES](engineering-services/COM2-ES/)
