@@ -14,6 +14,7 @@ appropriate evaluation or integration material.
 | Engineering Service | Capability | Internal qualification |
 |---|---|---|
 | [DATA01](DATA01/) | Auditable Data Foundation | 8/8 composition guarantees |
+| [DATA012](DATA012/) | Auditable Document Foundation | 8/8 composition guarantees |
 
 ## Qualified Specializations
 
