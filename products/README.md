@@ -88,6 +88,7 @@ controlled state transitions and verifiable content integrity.
 |---|---|---|
 | [DATA01](data/engineering-service-compositions/DATA01/) | Auditable Data Foundation | 8/8 |
 | [DATA012](data/engineering-service-compositions/DATA012/) | Auditable Document Foundation | 8/8 |
+| [DATA013](data/engineering-service-compositions/DATA013/) | Auditable State Foundation | 7/7 |
 | [DATA01-FHIR](data/engineering-service-compositions/DATA01-FHIR/) | Bounded healthcare data processing | 8/8 |
 | [DATA01-AI](data/engineering-service-compositions/DATA01-AI/) | Observable AI execution event auditing | 7/7 |
 

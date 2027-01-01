@@ -41,6 +41,7 @@ and domain-specific specialization.
 
 - [DATA01 — Auditable Data Foundation](products/data/engineering-service-compositions/DATA01/)
 - [DATA012 — Auditable Document Foundation](products/data/engineering-service-compositions/DATA012/)
+- [DATA013 — Auditable State Foundation](products/data/engineering-service-compositions/DATA013/)
 - [DATA01-FHIR — Auditable Healthcare Data Foundation](products/data/engineering-service-compositions/DATA01-FHIR/)
 - [DATA01-AI — Auditable AI Execution Event Foundation](products/data/engineering-service-compositions/DATA01-AI/)
 

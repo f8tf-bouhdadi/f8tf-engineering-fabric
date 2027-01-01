@@ -107,6 +107,7 @@ foundations for scoped enterprise integration.
 |---|---|
 | Auditable application data | [DATA01](../products/data/engineering-service-compositions/DATA01/) |
 | Auditable document management | [DATA012](../products/data/engineering-service-compositions/DATA012/) |
+| Auditable state management | [DATA013](../products/data/engineering-service-compositions/DATA013/) |
 | Bounded healthcare information processing | [DATA01-FHIR](../products/data/engineering-service-compositions/DATA01-FHIR/) |
 | Observable AI execution event auditing | [DATA01-AI](../products/data/engineering-service-compositions/DATA01-AI/) |
 | Assured communication interactions | [COM Services](../products/com/) |
