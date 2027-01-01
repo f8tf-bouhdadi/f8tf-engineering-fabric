@@ -45,6 +45,8 @@ activities may be required for customer-specific needs.
 Authorized public evaluation does not automatically
 grant commercial exploitation rights.
 
+[Evaluation and usage conditions](../EVALUATION_TERMS.md)
+
 ---
 
 ## 1. Start from an Engineering Service

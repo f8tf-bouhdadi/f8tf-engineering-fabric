@@ -28,10 +28,11 @@ The qualified delivery has been constructed and verified.
 Product 3 introduces no new Service Guarantee and does not
 replace the Product 2 executable qualification.
 
-Public executable distribution remains subject to
-publication and redistribution authorization.
+- [Download Qualified Delivery 1.1.0](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/download/data2-qualified-runtime-delivery-v1.1.0/F8TF_DATA2_QUALIFIED_RUNTIME_DELIVERY_1.1.0.tar.gz)
+- [Download SHA-256 checksum](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/download/data2-qualified-runtime-delivery-v1.1.0/F8TF_DATA2_QUALIFIED_RUNTIME_DELIVERY_1.1.0.tar.gz.sha256)
+- [Release details](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/tag/data2-qualified-runtime-delivery-v1.1.0)
 
-Contact F8TF for evaluation and operational access.
+[Evaluation and usage conditions](../../../../../../EVALUATION_TERMS.md)
 
 No general platform qualification or independent
 third-party certification is claimed.

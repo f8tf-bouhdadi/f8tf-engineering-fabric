@@ -48,10 +48,13 @@ LCS-11 through LCS-16.
 A sealed delivery verified and operated from an isolated
 client environment without requiring development source code.
 
-**Evaluate DATA1 Qualified Delivery 1.2.0.**
+**Download and evaluate DATA1.**
 
-Public executable access remains subject to publication
-and redistribution authorization.
+- [Download Qualified Delivery 1.2.0](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/download/data1-qualified-runtime-delivery-v1.2.0/F8TF_DATA1_QUALIFIED_RUNTIME_DELIVERY_1.2.0.tar.gz)
+- [Download SHA-256 checksum](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/download/data1-qualified-runtime-delivery-v1.2.0/F8TF_DATA1_QUALIFIED_RUNTIME_DELIVERY_1.2.0.tar.gz.sha256)
+- [Release details](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/tag/data1-qualified-runtime-delivery-v1.2.0)
+
+[Evaluation and usage conditions](../../../../EVALUATION_TERMS.md)
 
 **Evaluation prerequisites**
 
@@ -62,13 +65,12 @@ and redistribution authorization.
 
 **Quick evaluation**
 
-Once authorized delivery access has been provided:
-
-1. Verify the sealed archive SHA-256 and extract it.
-2. Read `README_OPERATOR.md`.
-3. Execute `bash ./VERIFY_QUALIFIED_RUNTIME.sh`.
-4. Execute `bash ./VERIFY_RUNTIME.sh`.
-5. Review the registration and query verification outcomes.
+1. Download the archive and SHA-256 checksum.
+2. Verify the sealed archive SHA-256 and extract it.
+3. Read `README_OPERATOR.md`.
+4. Execute `bash ./VERIFY_QUALIFIED_RUNTIME.sh`.
+5. Execute `bash ./VERIFY_RUNTIME.sh`.
+6. Review the registration and query verification outcomes.
 
 The runtime verification uses an isolated SQLite database.
 
