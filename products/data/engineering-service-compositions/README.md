@@ -37,3 +37,11 @@ Commercial integration is subject to applicable
 usage conditions and an agreed customer scope.
 
 [Evaluation guidance](../../../evaluation/)
+
+## Additional standards-driven specializations
+
+Internally qualified bounded profiles for scoped enterprise integration:
+
+- [DATA01-EPCIS — Auditable Supply Chain Event Foundation](DATA01-EPCIS/)
+- [DATA01-OPCUA — Auditable Industrial Measurement Foundation](DATA01-OPCUA/)
+- [DATA012-UBL — Auditable Invoice Foundation](DATA012-UBL/)

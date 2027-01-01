@@ -198,3 +198,11 @@ through composition and specialization of existing
 Data Engineering Services.
 
 [Explore compositions and specializations](engineering-service-compositions/)
+
+## Additional standards-driven specializations
+
+Internally qualified bounded profiles for scoped enterprise integration:
+
+- [DATA01-EPCIS — Auditable Supply Chain Event Foundation](engineering-service-compositions/DATA01-EPCIS/)
+- [DATA01-OPCUA — Auditable Industrial Measurement Foundation](engineering-service-compositions/DATA01-OPCUA/)
+- [DATA012-UBL — Auditable Invoice Foundation](engineering-service-compositions/DATA012-UBL/)

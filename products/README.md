@@ -124,3 +124,11 @@ RM-ODP specifications, qualification material, verification evidence and
 available lifecycle products.
 
 [Start an Evaluation](../evaluation/)
+
+## Additional standards-driven specializations
+
+Internally qualified bounded profiles for scoped enterprise integration:
+
+- [DATA01-EPCIS — Auditable Supply Chain Event Foundation](data/engineering-service-compositions/DATA01-EPCIS/)
+- [DATA01-OPCUA — Auditable Industrial Measurement Foundation](data/engineering-service-compositions/DATA01-OPCUA/)
+- [DATA012-UBL — Auditable Invoice Foundation](data/engineering-service-compositions/DATA012-UBL/)

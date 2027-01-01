@@ -100,3 +100,11 @@ Availability depends on the maturity of each Interaction Service.
 [About F8TF](about/)
 
 [Contact F8TF](mailto:m.bouhdadi@um5r.ac.ma)
+
+## Additional standards-driven specializations
+
+Internally qualified bounded profiles for scoped enterprise integration:
+
+- [DATA01-EPCIS — Auditable Supply Chain Event Foundation](products/data/engineering-service-compositions/DATA01-EPCIS/)
+- [DATA01-OPCUA — Auditable Industrial Measurement Foundation](products/data/engineering-service-compositions/DATA01-OPCUA/)
+- [DATA012-UBL — Auditable Invoice Foundation](products/data/engineering-service-compositions/DATA012-UBL/)
