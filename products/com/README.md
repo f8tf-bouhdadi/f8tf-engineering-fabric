@@ -89,6 +89,27 @@ Public Qualified Delivery, Qualified Runtime and Assured Integration-Ready Engin
 
 [Explore COM3-ES](engineering-services/COM3-ES/)
 
+---
+
+### COM6-ES — Assured Stream Interaction
+
+**Need**
+
+Preserve declared flow semantics across
+distributed Stream Interactions.
+
+**Interaction promise**
+
+Preserve declared flow identity, direction,
+participation and stream composition.
+
+**Availability**
+
+Public sealed Qualified Delivery with
+independent client verification.
+
+[Explore COM6-ES](engineering-services/COM6-ES/)
+
 ## Communication Service Portfolio
 
 F8TF Communication Services are developed progressively around bounded

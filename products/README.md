@@ -38,6 +38,16 @@ each completed Interrogation with its originating invocation.
 
 [Explore COM3-ES](com/engineering-services/COM3-ES/)
 
+### COM6-ES — Assured Stream Interaction
+
+Preserve the contractual identity, direction
+and participation of declared information flows.
+
+**Available:** Qualified Delivery and
+independent client verification.
+
+[Explore COM6-ES](com/engineering-services/COM6-ES/)
+
 [Browse Communication Services](com/)
 
 ## Data Services
