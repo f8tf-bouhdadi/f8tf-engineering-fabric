@@ -41,15 +41,47 @@ DATA1-ES establishes eight Service Guarantees:
 
 ## Lifecycle Products
 
-### Product 1 — Assured Integration-Ready Engineering Service Specification
+### Product 3 — Qualified Delivery
 
-LCS-01 through LCS-07.
+LCS-11 through LCS-16.
 
-The authoritative Service Contract, RM-ODP specifications,
-correspondences, UML projections, specification assurance
-and integration responsibilities.
+A sealed delivery verified and operated from an isolated
+client environment without requiring development source code.
 
-- [Explore Assured Specification 1.0.1](products/product1-assured-integration-ready-specification/)
+**Evaluate DATA1 Qualified Delivery 1.2.0.**
+
+Public executable access remains subject to publication
+and redistribution authorization.
+
+**Evaluation prerequisites**
+
+- .NET 10 runtime.
+- Windows x64 with Bash in the exercised environment.
+- SHA-256 verification and standard shell utilities.
+- Writable runtime-state and response locations.
+
+**Quick evaluation**
+
+Once authorized delivery access has been provided:
+
+1. Verify the sealed archive SHA-256 and extract it.
+2. Read `README_OPERATOR.md`.
+3. Execute `bash ./VERIFY_QUALIFIED_RUNTIME.sh`.
+4. Execute `bash ./VERIFY_RUNTIME.sh`.
+5. Review the registration and query verification outcomes.
+
+The runtime verification uses an isolated SQLite database.
+
+Contractual client interactions are available through
+`REGISTER_DATA1.sh` and `QUERY_DATA1.sh`, together with the supplied
+integration schemas and samples.
+
+These procedures verify delivered runtime identity
+and documented operational behaviour. They do not
+constitute a complete independent requalification
+of all eight Service Guarantees.
+
+- [Explore Qualified Delivery 1.2.0](products/product3-qualified-delivery/)
 
 ### Product 2 — Qualified Runtime
 
@@ -60,14 +92,15 @@ all eight DATA1 Service Guarantees.
 
 - [Explore Qualified Runtime](products/product2-qualified-runtime/)
 
-### Product 3 — Qualified Delivery
+### Product 1 — Assured Integration-Ready Engineering Service Specification
 
-LCS-11 through LCS-16.
+LCS-01 through LCS-07.
 
-A sealed delivery verified and operated from an isolated
-client environment without requiring development source code.
+The authoritative Service Contract, RM-ODP specifications,
+correspondences, UML projections, specification assurance
+and integration responsibilities.
 
-- [Explore Qualified Delivery 1.1.0](products/product3-qualified-delivery/)
+- [Explore Assured Specification 1.0.1](products/product1-assured-integration-ready-specification/)
 
 ## Contractual Interaction
 

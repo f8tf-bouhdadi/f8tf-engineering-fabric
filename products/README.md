@@ -56,7 +56,7 @@ Retrieve engineering evidence through deterministic and repeatable audit
 queries.
 
 **Available:** Assured Integration-Ready Engineering Service Specification
-1.0.1. Qualified Runtime and Qualified Delivery established.
+1.0.1. Qualified Delivery 1.2.0 established; binary distribution subject to authorization.
 
 [Explore DATA1-ES](data/engineering-services/DATA1/)
 
@@ -66,7 +66,7 @@ Preserve persistent documents with explicit operation outcomes,
 controlled state transitions and verifiable content integrity.
 
 **Available:** Assured Integration-Ready Engineering Service Specification
-1.0.0. Qualified Runtime and Qualified Delivery established.
+1.0.0. Qualified Delivery 1.1.0 established; binary distribution subject to authorization.
 
 [Explore DATA2-ES](data/engineering-services/DATA2/)
 

@@ -53,7 +53,7 @@ Verification, compliance, traceability and engineering audit.
 Assured Integration-Ready Engineering Service Specification 1.0.1
 is publicly available.
 
-Qualified Runtime and Qualified Delivery have been established.
+Qualified .NET 10 Runtime and Qualified Delivery 1.2.0 have been established.
 Evaluation and operational access can be discussed with F8TF.
 
 The previous Standard Qualified Delivery 1.0 remains available.
@@ -81,8 +81,8 @@ content integrity and auditable data compositions.
 
 **Availability**
 
-- Qualified Delivery 1.0.0 established.
-- Qualified Runtime 1.0.0 established.
+- Qualified Delivery 1.1.0 established.
+- Qualified .NET 10 Runtime established.
 - Assured Integration-Ready Engineering Service Specification 1.0.0.
 
 Binary distribution remains subject to redistribution review.

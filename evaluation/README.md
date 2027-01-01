@@ -11,6 +11,42 @@ Engineering Service satisfies a prospective client's bounded need.
 
 ---
 
+## Try. Verify. Integrate.
+
+### Try
+
+Discover the Engineering Service and obtain its
+publicly available delivery, where authorized.
+
+Verify package integrity before execution.
+
+Explore the documented interactions within the
+declared evaluation scope.
+
+### Verify
+
+Independently evaluate the declared Service Guarantees
+through the supplied verification mechanisms and evidence.
+
+Assess whether the Engineering Service satisfies
+your intended engineering need.
+
+### Integrate
+
+Integrate the Engineering Service through its
+declared contractual interfaces.
+
+Respect its qualification boundaries, deployment
+conditions and applicable usage rights.
+
+Additional integration, composition or qualification
+activities may be required for customer-specific needs.
+
+Authorized public evaluation does not automatically
+grant commercial exploitation rights.
+
+---
+
 ## 1. Start from an Engineering Service
 
 Before requesting an evaluation, review the Engineering Service that addresses
@@ -77,6 +113,34 @@ information where possible:
 - the guarantees of interest;
 - the proposed acceptance criteria;
 - and relevant constraints.
+
+---
+
+### Request Access to Non-Public Engineering Documents
+
+Publicly available executable deliveries may be evaluated
+without requesting access to non-public engineering documents,
+subject to their stated delivery and usage conditions.
+
+Additional technical documents and detailed assurance evidence
+may be requested for integration, technical assessment,
+due diligence or audit.
+
+A request should identify:
+
+- the target Engineering Service;
+- the requested documents or evidence category;
+- the intended evaluation purpose.
+
+Initial requests may be submitted through
+[GitHub Discussions](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/discussions)
+without confidential information.
+
+Further access may be arranged through an appropriate
+private channel, subject to applicable access conditions.
+
+Internal Engineering Factory assets are not part of
+the standard public delivery.
 
 ---
 

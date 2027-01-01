@@ -1,5 +1,31 @@
 # DATA1 Product 2 — Qualified Runtime
 
+## Current Qualified Runtime — .NET 10
+
+The current executable realization has undergone
+differential qualification against the declared
+8 Service Guarantees.
+
+The qualified runtime inventory contains 38 files.
+
+Qualified runtime identity record SHA-256
+(delivery-facing representation):
+
+`05c2c2b7f2c20de68e63baff474f23d3ddc90def0fea38b774fe2d87c1518243`
+
+The runtime is included in Qualified Delivery
+1.2.0.
+
+Technical qualification does not establish
+publication or unrestricted distribution rights.
+
+## Historical runtime baseline
+
+The following material records the preceding qualified
+realization and preserves its historical evidence.
+
+---
+
 ## Lifecycle Scope
 
 LCS-08 through LCS-10.

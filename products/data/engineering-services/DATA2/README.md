@@ -33,7 +33,41 @@ with explicit operation outcomes and conditional mutation.
 
 Sealed delivery verified and operated in an isolated client environment.
 
-[Explore Qualified Delivery](products/product3-qualified-delivery/)
+**Evaluate DATA2 Qualified Delivery 1.1.0.**
+
+Public executable access remains subject to publication
+and redistribution authorization.
+
+**Evaluation prerequisites**
+
+- .NET 10 runtime.
+- Windows x64 with Bash in the exercised environment.
+- SHA-256 verification and standard shell utilities.
+- Python 3 for operational verification.
+- Writable database and response locations.
+
+**Quick evaluation**
+
+Once authorized delivery access has been provided:
+
+1. Verify the sealed archive SHA-256 and extract it.
+2. Read `README_OPERATOR.md`.
+3. Execute `bash ./VERIFY_QUALIFIED_RUNTIME.sh`.
+4. Execute `bash ./VERIFY_RUNTIME.sh`.
+5. Review the document-management verification outcomes.
+
+The runtime verification uses an isolated SQLite database.
+
+Contractual client interactions are available through
+`RUN_DATA2.sh`, together with the supplied
+integration schemas and samples.
+
+These procedures verify delivered runtime identity
+and documented operational behaviour. They do not
+constitute a complete independent requalification
+of all nine Service Guarantees.
+
+[Explore Qualified Delivery 1.1.0](products/product3-qualified-delivery/)
 
 ### Product 2 — Qualified Runtime
 

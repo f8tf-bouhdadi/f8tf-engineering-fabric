@@ -1,5 +1,48 @@
 # DATA1 Product 3 — Qualified Delivery
 
+## Current Qualified Delivery — 1.2.0
+
+The .NET 10 Qualified Delivery has been established
+through differential qualification and isolated
+client verification.
+
+| Delivery property | Result |
+|---|---|
+| Service Guarantees | 8/8 satisfied |
+| Qualified runtime inventory | 38 files |
+| Delivery inventory including manifest | 70 files |
+| Technical delivery status | SATISFIED |
+
+### Sealed archive
+
+`F8TF_DATA1_QUALIFIED_RUNTIME_DELIVERY_1.2.0.tar.gz`
+
+Archive SHA-256:
+
+`ec5b1c37b12d76e2d50f2f160fe801b8537387f585f675a1e92efaa342d2345f`
+
+### Evaluation and access
+
+The qualified delivery has been constructed and verified.
+
+Product 3 introduces no new Service Guarantee and does not
+replace the Product 2 executable qualification.
+
+Public executable distribution remains subject to
+publication and redistribution authorization.
+
+Contact F8TF for evaluation and operational access.
+
+No general platform qualification or independent
+third-party certification is claimed.
+
+## Historical Qualified Delivery — 1.1.0
+
+The following material preserves the preceding
+qualified delivery baseline and its evidence.
+
+---
+
 ## Version
 
 1.1.0
