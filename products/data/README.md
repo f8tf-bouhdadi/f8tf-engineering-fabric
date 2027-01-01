@@ -97,10 +97,23 @@ F8TF Data Services portfolio.
 They are introduced here as portfolio capabilities. Their individual public
 service surfaces and lifecycle products are established progressively.
 
-### DATA3-ES — Versioned Key-Value Index
+### DATA3-ES — Keyed State Management
 
-Manage versioned engineering entries through deterministic, idempotent
-operations.
+Establish, retrieve, replace and delete keyed state
+through explicit operation outcomes and protected
+state identity semantics.
+
+The engineering patrimony includes a historical
+versioned index realization and a distinct
+internally qualified in-process keyed-state profile.
+
+The qualified in-process profile is non-persistent
+and participates in the DATA013 composition.
+
+[Explore DATA013 — Auditable State Foundation](engineering-service-compositions/DATA013/)
+
+A standalone public qualified DATA3 delivery is
+not established by this portfolio entry.
 
 ### DATA4-ES — Distributed Data
 
@@ -133,6 +146,16 @@ and produce reproducible evidence of supported write-quorum enforcement.
 Validate a bounded shard-routing policy, deterministically select a logical
 shard identifier for each supplied routing key and produce reproducible routing
 evidence.
+
+### DATA10-ES — Idempotency Policy
+
+Address repeated interaction handling through
+explicit request identity and idempotency policy.
+
+Historical engineering assets and service
+specifications exist. Their current operational
+qualification and delivery maturity remain
+subject to engineering review.
 
 ## Progressive Portfolio Development
 

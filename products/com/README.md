@@ -115,9 +115,37 @@ independent client verification.
 F8TF Communication Services are developed progressively around bounded
 interaction protocols and explicit communication guarantees.
 
-Additional Communication Services may address recurring distributed-system
-interaction needs while preserving their own explicit service boundaries and
-guarantees.
+### COM4-ES — HTTP RPC Interaction
+
+Address operation-oriented distributed interaction
+through HTTP RPC technology bindings.
+
+Historical V1 engineering assets exist.
+Current qualification and delivery maturity
+remain subject to review.
+
+### COM5-ES — Routing Pipeline
+
+Address controlled processing and routing of
+communication interactions through explicit
+pipeline stages.
+
+Historical V1 engineering assets exist.
+Current qualification and delivery maturity
+remain subject to review.
+
+### COM7-ES — Event Interoperability
+
+Address interoperability between event-oriented
+distributed interactions.
+
+An Enterprise Viewpoint specification has been
+established. Executable qualification and public
+qualified delivery are not claimed here.
+
+These portfolio capabilities are distinct from
+the publicly available COM1, COM2, COM3 and
+COM6 qualified deliveries.
 
 ## Engineering and Technical Depth
 
@@ -140,5 +168,6 @@ than to this family navigation page.
 - [COM1-ES — Bounded Framed Message Interaction](engineering-services/COM1-ES/)
 - [COM2-ES — Controlled Interaction Admission](engineering-services/COM2-ES/)
 - [COM3-ES — Assured Operation Interaction](engineering-services/COM3-ES/)
+- [COM6-ES — Assured Stream Interaction](engineering-services/COM6-ES/)
 - [F8TF Interaction Services Catalog](../)
 - [F8TF Data Services](../data/)
