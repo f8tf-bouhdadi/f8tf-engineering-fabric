@@ -1,22 +1,37 @@
 # F8TF Data Engineering Service Compositions
 
-This directory exposes qualified compositions of autonomous Data Engineering
-Services.
+Engineering Service compositions and specializations
+provide reusable capabilities for enterprise integration.
 
-A composition is an engineering object with its own:
+## Try. Verify. Integrate.
 
-- composition identity;
-- participating Engineering Services;
-- service bindings;
-- information correspondences;
-- invariants;
-- end-to-end guarantees;
-- acceptance criteria;
-- verification rules;
-- composition evidence.
+Discover the offered capabilities, assess their
+declared qualification scope and request the
+appropriate evaluation or integration material.
 
-No Data Engineering Service Composition is currently exposed publicly.
+## Qualified Compositions
 
-Qualified compositions may be published only after their public service
-boundary, guarantees, verification material and delivery have been reviewed
-for external release.
+| Engineering Service | Capability | Internal qualification |
+|---|---|---|
+| [DATA01](DATA01/) | Auditable Data Foundation | 8/8 composition guarantees |
+
+## Qualified Specializations
+
+| Engineering Service | Domain | Internal qualification |
+|---|---|---|
+| [DATA01-FHIR](DATA01-FHIR/) | Bounded healthcare data processing | 8/8 |
+| [DATA01-AI](DATA01-AI/) | Observable AI execution event auditing | 7/7 |
+
+## Delivery and Integration
+
+Qualification of an Engineering Service does not
+automatically establish a standalone qualified delivery.
+
+Evaluation material and additional engineering
+documents may be requested through
+[GitHub Discussions](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/discussions).
+
+Commercial integration is subject to applicable
+usage conditions and an agreed customer scope.
+
+[Evaluation guidance](../../../evaluation/)

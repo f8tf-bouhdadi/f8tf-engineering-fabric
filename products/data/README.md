@@ -167,3 +167,11 @@ than to this family navigation page.
 - [DATA2-ES — Assured Persistent Document Storage Engineering Service](engineering-services/DATA2/)
 - [F8TF Interaction Services Catalog](../)
 - [F8TF Communication Services](../com/)
+
+## Engineering Service Compositions and Specializations
+
+Explore qualified engineering capabilities constructed
+through composition and specialization of existing
+Data Engineering Services.
+
+[Explore compositions and specializations](engineering-service-compositions/)
