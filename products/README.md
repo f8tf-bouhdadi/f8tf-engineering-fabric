@@ -82,6 +82,25 @@ controlled state transitions and verifiable content integrity.
 
 [Browse Data Services](data/)
 
+## Engineering Service Compositions and Specializations
+
+| Service | Capability | Internal qualification |
+|---|---|---|
+| [DATA01](data/engineering-service-compositions/DATA01/) | Auditable Data Foundation | 8/8 |
+| [DATA012](data/engineering-service-compositions/DATA012/) | Auditable Document Foundation | 8/8 |
+| [DATA01-FHIR](data/engineering-service-compositions/DATA01-FHIR/) | Bounded healthcare data processing | 8/8 |
+| [DATA01-AI](data/engineering-service-compositions/DATA01-AI/) | Observable AI execution event auditing | 7/7 |
+
+Composition-level and specialization-level
+qualification remains distinct from the
+qualification of constituent services.
+
+Standalone delivery availability is stated
+on each individual service page.
+
+[Explore compositions and specializations](data/engineering-service-compositions/)
+
+
 ## Other Engineering Services
 
 ### NET0-ES — Policy-Constrained Fabric Binding

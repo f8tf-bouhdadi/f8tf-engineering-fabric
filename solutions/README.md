@@ -98,6 +98,30 @@ Relevant capability areas:
 
 [Explore Engineering Capabilities](../engineering-capabilities/)
 
+## Reusable Engineering Foundations for Enterprise Needs
+
+F8TF provides existing qualified engineering
+foundations for scoped enterprise integration.
+
+| Enterprise need | Relevant engineering foundation |
+|---|---|
+| Auditable application data | [DATA01](../products/data/engineering-service-compositions/DATA01/) |
+| Auditable document management | [DATA012](../products/data/engineering-service-compositions/DATA012/) |
+| Bounded healthcare information processing | [DATA01-FHIR](../products/data/engineering-service-compositions/DATA01-FHIR/) |
+| Observable AI execution event auditing | [DATA01-AI](../products/data/engineering-service-compositions/DATA01-AI/) |
+| Assured communication interactions | [COM Services](../products/com/) |
+
+These are candidate enterprise integration
+directions, not independently qualified
+turnkey enterprise solutions.
+
+Customer-specific requirements,
+acceptance criteria, delivery conditions
+and commercial scope must be agreed.
+
+[Request technical and commercial assessment](../evaluation/)
+
+
 ## How F8TF responds
 
 Engineering Concern
