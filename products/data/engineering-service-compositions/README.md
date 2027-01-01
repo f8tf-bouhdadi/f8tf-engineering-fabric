@@ -15,6 +15,7 @@ appropriate evaluation or integration material.
 |---|---|---|
 | [DATA01](DATA01/) | Auditable Data Foundation | 8/8 composition guarantees |
 | [DATA012](DATA012/) | Auditable Document Foundation | 8/8 composition guarantees |
+| [DATA013](DATA013/) | Auditable State Foundation | 7/7 composition guarantees |
 
 ## Qualified Specializations
 
