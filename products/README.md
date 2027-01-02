@@ -52,7 +52,7 @@ independent client verification.
 
 Submit supported local RPC interactions with explicit contractual outcomes.
 
-**Availability:** Internal bounded qualification and controlled evaluation on request. Public downloadable delivery pending publication review.
+**Availability:** Shared Qualified Delivery for public technical evaluation.
 
 [Explore COM4-ES](com/engineering-services/COM4-ES/)
 
@@ -60,7 +60,7 @@ Submit supported local RPC interactions with explicit contractual outcomes.
 
 Select supported local routes with explicit admission and rejection outcomes.
 
-**Availability:** Internal bounded qualification and controlled evaluation on request. Public downloadable delivery pending publication review.
+**Availability:** Shared Qualified Delivery for public technical evaluation.
 
 [Explore COM5-ES](com/engineering-services/COM5-ES/)
 

@@ -120,8 +120,8 @@ interaction protocols and explicit communication guarantees.
 Bounded HTTP RPC admission and supported operation selection through the local /rpc endpoint.
 
 Internal bounded application and shared delivery qualification
-have been established. Public downloadable delivery is pending
-publication review.
+have been established. The shared Qualified Delivery is
+available for technical evaluation.
 
 [Explore COM4-ES](engineering-services/COM4-ES/)
 
@@ -130,8 +130,8 @@ publication review.
 Bounded local HTTP route selection through the /route endpoint.
 
 Internal bounded application and shared delivery qualification
-have been established. Public downloadable delivery is pending
-publication review.
+have been established. The shared Qualified Delivery is
+available for technical evaluation.
 
 [Explore COM5-ES](engineering-services/COM5-ES/)
 

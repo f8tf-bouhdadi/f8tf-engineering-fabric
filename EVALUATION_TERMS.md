@@ -7,6 +7,8 @@ These conditions concern the F8TF-owned components of:
 - DATA1 Qualified Runtime Delivery 1.2.0;
 - DATA2 Qualified Runtime Delivery 1.1.0;
 - COM6 Qualified Delivery 18bb6b51f9883230 and its independent client verifier.
+- COM4-COM5 Public Qualified Delivery dated 2 January 2027,
+  archive SHA-256 `2a5cfbe06c6df6fed8a4d820ef4857588a8044e4e13fe094b327a049328a26e7`, and its supplied client verification mechanism.
 
 ## Technical Evaluation
 

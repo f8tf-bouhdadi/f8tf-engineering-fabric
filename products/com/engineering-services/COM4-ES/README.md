@@ -21,15 +21,24 @@ through independent archive-based client verification.
 
 A bounded shared delivery has been qualified internally.
 
-Public downloadable delivery is not currently available.
-Controlled technical evaluation may be requested.
+The internally qualified shared COM4-COM5 delivery
+is available for technical evaluation.
+
+- [Download Qualified Delivery](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/download/com4-com5-public-qualified-delivery-2027-01-02/F8TF_COM4_COM5_PUBLIC_DELIVERY_2027-01-02_CANDIDATE.zip)
+- [SHA-256 checksum](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/download/com4-com5-public-qualified-delivery-2027-01-02/F8TF_COM4_COM5_PUBLIC_DELIVERY_2027-01-02_CANDIDATE.zip.sha256)
+- [Release and qualification summary](https://github.com/f8tf-bouhdadi/f8tf-engineering-fabric/releases/tag/com4-com5-public-qualified-delivery-2027-01-02)
+
+The archive retains its original candidate filename.
+Its external qualification summary establishes its
+subsequent internal qualification status.
 
 ### Product 2 — Qualified Runtime
 
 A qualified executable realization and its identity
 have been established within the declared scope.
 
-Public runtime distribution is subject to publication review.
+The qualified public-facing runtime is included
+in the shared Product 3 delivery.
 
 ### Product 1 — Assured Integration-Ready Engineering Service Specification
 
