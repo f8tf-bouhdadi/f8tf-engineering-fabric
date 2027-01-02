@@ -21,3 +21,10 @@ Current publicly described Communication Engineering Services:
 
 Implementation source and controlled executable Runtime Deliveries are not
 part of this public service-definition surface unless explicitly stated.
+
+## Additional internally qualified services
+
+- [COM4-ES — Bounded Local HTTP RPC](COM4-ES/)
+- [COM5-ES — Bounded Local HTTP Route Selection](COM5-ES/)
+
+Public delivery availability is stated separately on each service page.

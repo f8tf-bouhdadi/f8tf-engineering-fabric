@@ -121,14 +121,23 @@ Manage distributed engineering data through bounded replication and failover.
 
 ### DATA5-ES — Bounded Workflow Orchestration
 
-Orchestrate bounded engineering workflows through explicit contracts, ordered
-execution, traceability and reproducible verification evidence.
+Bounded workflow execution within the qualified in-process service profile.
+
+Internal bounded application and shared delivery qualification
+have been established. Public downloadable delivery is pending
+publication review.
+
+[Explore DATA5-ES](engineering-services/DATA5/)
 
 ### DATA6-ES — Service Execution Observability
 
-Measure and trace Engineering Service executions through contractual metric
-events, append-only recording, bounded service-level evaluation and
-reproducible audit evidence.
+Bounded in-process observability and declared service-level evaluation.
+
+Internal bounded application and shared delivery qualification
+have been established. Public downloadable delivery is pending
+publication review.
+
+[Explore DATA6-ES](engineering-services/DATA6/)
 
 ### DATA7-ES — Interaction Identity Preservation
 

@@ -115,24 +115,25 @@ independent client verification.
 F8TF Communication Services are developed progressively around bounded
 interaction protocols and explicit communication guarantees.
 
-### COM4-ES — HTTP RPC Interaction
+### COM4-ES — Bounded Local HTTP RPC
 
-Address operation-oriented distributed interaction
-through HTTP RPC technology bindings.
+Bounded HTTP RPC admission and supported operation selection through the local /rpc endpoint.
 
-Historical V1 engineering assets exist.
-Current qualification and delivery maturity
-remain subject to review.
+Internal bounded application and shared delivery qualification
+have been established. Public downloadable delivery is pending
+publication review.
 
-### COM5-ES — Routing Pipeline
+[Explore COM4-ES](engineering-services/COM4-ES/)
 
-Address controlled processing and routing of
-communication interactions through explicit
-pipeline stages.
+### COM5-ES — Bounded Local HTTP Route Selection
 
-Historical V1 engineering assets exist.
-Current qualification and delivery maturity
-remain subject to review.
+Bounded local HTTP route selection through the /route endpoint.
+
+Internal bounded application and shared delivery qualification
+have been established. Public downloadable delivery is pending
+publication review.
+
+[Explore COM5-ES](engineering-services/COM5-ES/)
 
 ### COM7-ES — Event Interoperability
 

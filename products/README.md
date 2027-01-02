@@ -48,6 +48,22 @@ independent client verification.
 
 [Explore COM6-ES](com/engineering-services/COM6-ES/)
 
+### COM4-ES — Bounded Local HTTP RPC
+
+Submit supported local RPC interactions with explicit contractual outcomes.
+
+**Availability:** Internal bounded qualification and controlled evaluation on request. Public downloadable delivery pending publication review.
+
+[Explore COM4-ES](com/engineering-services/COM4-ES/)
+
+### COM5-ES — Bounded Local HTTP Route Selection
+
+Select supported local routes with explicit admission and rejection outcomes.
+
+**Availability:** Internal bounded qualification and controlled evaluation on request. Public downloadable delivery pending publication review.
+
+[Explore COM5-ES](com/engineering-services/COM5-ES/)
+
 [Browse Communication Services](com/)
 
 ## Data Services
@@ -79,6 +95,22 @@ controlled state transitions and verifiable content integrity.
 1.0.0. Public Qualified Delivery 1.1.0.
 
 [Explore DATA2-ES](data/engineering-services/DATA2/)
+
+### DATA5-ES — Bounded Workflow Orchestration
+
+Execute bounded engineering workflows with explicit execution outcomes and traceable ordered processing.
+
+**Availability:** Internal bounded qualification and controlled evaluation on request. Public downloadable delivery pending publication review.
+
+[Explore DATA5-ES](data/engineering-services/DATA5/)
+
+### DATA6-ES — Service Execution Observability
+
+Observe engineering service execution through explicit metric events and reproducible evidence.
+
+**Availability:** Internal bounded qualification and controlled evaluation on request. Public downloadable delivery pending publication review.
+
+[Explore DATA6-ES](data/engineering-services/DATA6/)
 
 [Browse Data Services](data/)
 

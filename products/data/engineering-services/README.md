@@ -25,3 +25,10 @@ Current publicly separated service definitions:
 A relationship between Engineering Services is not implied by numbering or
 catalog order. Relationships are declared through qualified Engineering
 Service Compositions.
+
+## Additional internally qualified services
+
+- [DATA5-ES — Bounded Workflow Orchestration](DATA5/)
+- [DATA6-ES — Service Execution Observability](DATA6/)
+
+Public delivery availability is stated separately on each service page.
