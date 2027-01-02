@@ -70,6 +70,11 @@ For each service, examine:
 
 ## 2. Standard Evaluation
 
+### Available client guides
+
+- [COM4-COM5 — Try, Verify and Integrate](../products/com/engineering-services/COM4-COM5-CLIENT.md)
+
+
 Some F8TF Engineering Services provide a publicly available qualified delivery.
 
 When a public qualified delivery is available, you can evaluate the service

@@ -17,6 +17,11 @@ through independent archive-based client verification.
 
 ## Try. Verify. Integrate.
 
+- **Try:** [Download and evaluate](../COM4-COM5-CLIENT.md#try--obtain-the-qualified-delivery)
+- **Verify:** [Run independent verification](../COM4-COM5-CLIENT.md#verify--establish-independent-confidence)
+- **Integrate:** [Use the declared interfaces](../COM4-COM5-CLIENT.md#integrate--use-the-declared-interfaces)
+
+
 ### Product 3 — Qualified Delivery
 
 A bounded shared delivery has been qualified internally.
